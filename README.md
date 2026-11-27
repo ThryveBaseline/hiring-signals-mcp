@@ -4,7 +4,7 @@ Free [Model Context Protocol](https://modelcontextprotocol.io) server for the [H
 
 This repository is the public manifest and a stdio client. It does **not** contain the API's source code.
 
-<!-- mcp-name: io.github.thryvebaseline/hiring-signals -->
+<!-- mcp-name: io.github.ThryveBaseline/hiring-signals -->
 
 ## Remote server (recommended)
 
@@ -78,4 +78,4 @@ Optional env: `HIRING_SIGNALS_API_URL` (defaults to the production API).
 
 ## Registry
 
-Official MCP Registry name: `io.github.thryvebaseline/hiring-signals`
+Official MCP Registry name: `io.github.ThryveBaseline/hiring-signals`

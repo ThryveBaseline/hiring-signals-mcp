@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.thryvebaseline/hiring-signals",
+  "name": "io.github.ThryveBaseline/hiring-signals",
   "title": "Hiring Signals",
   "description": "Live jobs from company career sites, with pay ranges and hiring velocity.",
   "repository": {
