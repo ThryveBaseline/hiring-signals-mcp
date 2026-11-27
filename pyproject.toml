@@ -1,0 +1,22 @@
+[project]
+name = "hiring-signals-mcp"
+version = "1.0.0"
+description = "Stdio MCP client for the Hiring Signals API (live company career-site jobs)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "ThryveBaseline" }]
+dependencies = [
+  "mcp==2.3.0",
+  "httpx==0.29.0",
+]
+[project.urls]
+Homepage = "https://api-production-47e35dbb.up.railway.app"
+Repository = "https://github.com/ThryveBaseline/hiring-signals-mcp"
+[project.scripts]
+hiring-signals-mcp = "hiring_signals_mcp.server:main"
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+where = ["src"]

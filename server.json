@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.thryvebaseline/hiring-signals",
+  "title": "Hiring Signals",
+  "description": "Live jobs from company career sites, with pay ranges and hiring velocity.",
+  "repository": {
+    "url": "https://github.com/ThryveBaseline/hiring-signals-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://api-production-47e35dbb.up.railway.app",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api-production-47e35dbb.up.railway.app/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Free API key from POST /v1/keys (100 credits, no card). Optional for get_status and a small search preview.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
