@@ -6,6 +6,9 @@ This repository is the public manifest and a stdio client. It does **not** conta
 
 <!-- mcp-name: io.github.ThryveBaseline/hiring-signals -->
 
+[![Hiring Signals MCP connector](https://glama.ai/mcp/connectors/io.github.ThryveBaseline/hiring-signals/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ThryveBaseline/hiring-signals)
+
+
 ## Remote server (recommended)
 
 Connect any MCP client to:
